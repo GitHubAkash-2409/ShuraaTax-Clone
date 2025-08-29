@@ -1,0 +1,19 @@
+:root {
+    /* UI Elements */
+    --color-navbar-primary: #f5f5f5;
+    --color-navbar-secondary: #14212a;
+    --color-navbar-alert: #ff7675;
+    --color-footer-primary: #2f3a56;
+    --color-footer-secondary: #14212a;
+
+    /* Brand Colors */
+    --primary-color: #2f3a56;
+    --secondary-color: #47b377;
+    --accent-color: #e74c3c;
+
+    /* Utility Colors */
+    --background-color: #f5f5f5;
+    --text-color-primary: #333333;
+    --text-color-secondary: #f5f5f5;
+    
+}
